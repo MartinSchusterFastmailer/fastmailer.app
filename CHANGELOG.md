@@ -34,3 +34,4 @@
 - 2026-11-26: handle empty recipient list gracefully
 - 2026-11-27: reuse TLS sessions between messages
 - 2026-11-30: add markdown link check
+- 2026-12-01: correct typo in API reference
