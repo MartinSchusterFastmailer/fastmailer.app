@@ -35,3 +35,4 @@
 - 2026-11-27: reuse TLS sessions between messages
 - 2026-11-30: add markdown link check
 - 2026-12-01: correct typo in API reference
+- 2026-12-02: close socket after failed handshake
