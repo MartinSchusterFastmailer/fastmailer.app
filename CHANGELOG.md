@@ -38,3 +38,4 @@
 - 2026-12-02: close socket after failed handshake
 - 2026-12-03: encode non-ASCII display names per RFC 2047
 - 2026-12-04: respect server-advertised SIZE limit
+- 2026-12-07: correct off-by-one in backoff counter
