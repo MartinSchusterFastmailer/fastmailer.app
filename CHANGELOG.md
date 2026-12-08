@@ -39,3 +39,4 @@
 - 2026-12-03: encode non-ASCII display names per RFC 2047
 - 2026-12-04: respect server-advertised SIZE limit
 - 2026-12-07: correct off-by-one in backoff counter
+- 2026-12-08: handle empty recipient list gracefully
