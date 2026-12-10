@@ -41,3 +41,4 @@
 - 2026-12-07: correct off-by-one in backoff counter
 - 2026-12-08: handle empty recipient list gracefully
 - 2026-12-09: use monotonic clock for timeout calculation
+- 2026-12-10: prepare 0.4.2
