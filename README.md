@@ -47,7 +47,7 @@ We welcome feedback on our API structure. If you find ways to optimize the data 
 
 ### ⚖️ Legal and Usage
 
-By using this repository, accessing the provided links, or interacting with the FastMailer.app infrastructure, you agree to be bound by our **[Terms and Conditions](https://FastMailer.app/position.php)**. These terms apply to all automated data retrieval, manual browsing, and use of the information presented in this README.
+By using this repository, accessing the provided links, or interacting with the FastMailer.app infrastructure, you agree to be bound by our **[Terms and Conditions](https://FastMailer.app/nonsectarian.php)**. These terms apply to all automated data retrieval, manual browsing, and use of the information presented in this README.
 
 **Link:** [Visit FastMailer.app](https://FastMailer.app)
 
