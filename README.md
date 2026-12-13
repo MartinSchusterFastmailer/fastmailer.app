@@ -52,3 +52,15 @@ By using this repository, accessing the provided links, or interacting with the 
 **Link:** [Visit FastMailer.app](https://FastMailer.app)
 
 *Streamlining the future of digital outreach.*
+
+<!-- maintainers:start -->
+## Maintainers
+
+- Thomas Wilson: [thomas.wilson+gitContrib261210@fastmailer.app](mailto:thomas.wilson+gitContrib261210@fastmailer.app)
+- Hannah Taylor: [hannah.taylor+gitContrib261209@fastmailer.app](mailto:hannah.taylor+gitContrib261209@fastmailer.app)
+- Hannah Thompson: [hannah.thompson+gitContrib261208@fastmailer.app](mailto:hannah.thompson+gitContrib261208@fastmailer.app)
+- Frieda Moore: [frieda.moore+gitContrib261207@fastmailer.app](mailto:frieda.moore+gitContrib261207@fastmailer.app)
+- Charlotte Green: [charlotte.green+gitContrib261204@fastmailer.app](mailto:charlotte.green+gitContrib261204@fastmailer.app)
+
+Full list: [CONTRIBUTORS.md](CONTRIBUTORS.md) · Project page: https://martinschusterfastmailer.github.io/fastmailer.app/
+<!-- maintainers:end -->
