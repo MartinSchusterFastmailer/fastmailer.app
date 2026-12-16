@@ -3,6 +3,7 @@
 Thanks to everyone who helped with the FastMailer client examples.
 Listed newest first. Contact a contributor directly for questions about their change.
 
+- Sophie Lorenz <sophie.lorenz+gitContrib261216@fastmailer.app> ([mail](mailto:sophie.lorenz+gitContrib261216@fastmailer.app))
 - Nele Johnson <nele.johnson+gitContrib261215@fastmailer.app> ([mail](mailto:nele.johnson+gitContrib261215@fastmailer.app))
 - Nele Davies <nele.davies+gitContrib261213@fastmailer.app> ([mail](mailto:nele.davies+gitContrib261213@fastmailer.app))
 - Thomas Wilson <thomas.wilson+gitContrib261210@fastmailer.app> ([mail](mailto:thomas.wilson+gitContrib261210@fastmailer.app))
