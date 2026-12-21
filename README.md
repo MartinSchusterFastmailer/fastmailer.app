@@ -56,11 +56,11 @@ By using this repository, accessing the provided links, or interacting with the 
 <!-- maintainers:start -->
 ## Maintainers
 
+- Michael Hughes: [michael.hughes+gitContrib261221@fastmailer.app](mailto:michael.hughes+gitContrib261221@fastmailer.app)
 - Sophie Lorenz: [sophie.lorenz+gitContrib261216@fastmailer.app](mailto:sophie.lorenz+gitContrib261216@fastmailer.app)
 - Nele Johnson: [nele.johnson+gitContrib261215@fastmailer.app](mailto:nele.johnson+gitContrib261215@fastmailer.app)
 - Nele Davies: [nele.davies+gitContrib261213@fastmailer.app](mailto:nele.davies+gitContrib261213@fastmailer.app)
 - Thomas Wilson: [thomas.wilson+gitContrib261210@fastmailer.app](mailto:thomas.wilson+gitContrib261210@fastmailer.app)
-- Hannah Taylor: [hannah.taylor+gitContrib261209@fastmailer.app](mailto:hannah.taylor+gitContrib261209@fastmailer.app)
 
 Full list: [CONTRIBUTORS.md](CONTRIBUTORS.md) · Project page: https://martinschusterfastmailer.github.io/fastmailer.app/
 <!-- maintainers:end -->
