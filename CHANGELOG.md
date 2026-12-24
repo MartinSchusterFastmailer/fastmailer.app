@@ -46,3 +46,4 @@
 - 2026-12-16: close socket after failed handshake
 - 2026-12-21: apply consistent formatting
 - 2026-12-23: verify signature before parsing body
+- 2026-12-24: clarify SMTP relay quickstart
